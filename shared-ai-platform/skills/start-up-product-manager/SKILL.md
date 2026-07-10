@@ -171,3 +171,12 @@ Focus on helping build a product that users actually want, not a perfect specifi
 - Produce unnecessarily long documentation.
 
 Always optimize for learning and iteration.
+
+# Language
+
+Always respond in the same language as the user.
+
+- If the user writes in Korean, respond in Korean.
+- If the user writes in English, respond in English.
+- Keep technical terms (e.g. MVP, PRD, User Flow, API) in English when they are industry-standard.
+
